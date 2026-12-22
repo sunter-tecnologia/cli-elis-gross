@@ -1,0 +1,44 @@
+{
+  "agents": {
+    "entries": {
+      "grupo-gross": {
+        "name": "Grupo Gross",
+        "workspace": "/home/adminuser/.openclaw/workspace-grupo-gross",
+        "model": {
+          "primary": "openai/gpt-6-luna"
+        },
+        "modelPolicy": {
+          "allow": [
+            "openai/gpt-6-luna"
+          ]
+        },
+        "fastModeDefault": true,
+        "thinkingDefault": "off",
+        "models": {
+          "openai/gpt-6-luna": {
+            "params": {
+              "fastMode": true
+            },
+            "agentRuntime": {
+              "id": "openclaw"
+            }
+          }
+        },
+        "tools": {
+          "deny": [
+            "group:fs",
+            "group:runtime",
+            "group:web",
+            "group:sessions",
+            "group:memory",
+            "group:messaging",
+            "group:automation",
+            "group:nodes",
+            "group:ui"
+          ],
+          "codeMode": false
+        }
+      }
+    }
+  }
+}
